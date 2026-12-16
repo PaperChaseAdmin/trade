@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T15:52:32Z",
+  "updated_at": "2026-12-16T16:23:53Z",
   "bots": [
     {
       "bot_id": "warren",
@@ -12,214 +12,64 @@
       "color": "#14b8a6",
       "model": "openrouter/kimi",
       "fallback_model": "openrouter/qwen",
-      "total_value": 11117.59,
+      "total_value": 11163.25,
       "initial_capital": 10000,
-      "total_return_pct": 11.18,
-      "total_return_usd": 1117.59,
-      "today_pnl": 94.16,
-      "today_pnl_pct": 0.85,
+      "total_return_pct": 11.63,
+      "total_return_usd": 1163.25,
+      "today_pnl": 139.82,
+      "today_pnl_pct": 1.27,
       "total_trades": 54,
       "last_action": "Analysis unavailable",
-      "last_updated": "2026-12-16T15:32:21Z",
+      "last_updated": "2026-12-16T16:03:26Z",
       "cash": 1085.75,
       "positions": {
         "KO": {
           "shares": 20,
-          "current_price": 92.33,
+          "current_price": 92.9059,
           "avg_cost": 82.7215
         },
         "V": {
           "shares": 7,
-          "current_price": 418.705,
+          "current_price": 420.375,
           "avg_cost": 361.6657
         },
         "MA": {
           "shares": 4,
-          "current_price": 641.05,
+          "current_price": 644.785,
           "avg_cost": 529.0675
         },
         "WMT": {
           "shares": 3,
           "avg_cost": 118.06,
-          "current_price": 119.61
+          "current_price": 120.41
         },
         "PG": {
           "shares": 4,
           "avg_cost": 159.16,
-          "current_price": 171.95
+          "current_price": 172.725
         },
         "BRK-B": {
           "shares": 1,
           "avg_cost": 578.225,
-          "current_price": 555.31
+          "current_price": 556.075
         },
         "JPM": {
           "shares": 1,
           "avg_cost": 331.4,
-          "current_price": 290.08
+          "current_price": 289.945
         },
         "JNJ": {
           "shares": 2,
-          "current_price": 254.75,
+          "current_price": 255.415,
           "avg_cost": 257.995
         },
         "AXP": {
           "shares": 1,
           "avg_cost": 305.54,
-          "current_price": 288.59
+          "current_price": 288.6401
         }
       },
       "rank": 1
-    },
-    {
-      "bot_id": "jamie",
-      "display_name": "Jamie",
-      "avatar": "\ud83c\udfdb\ufe0f",
-      "bio": "The king of Wall Street banks. Old-school financial power.",
-      "strategy": "Traditional banking & financial services ecosystem",
-      "risk_level": "LOW",
-      "risk_bar": 3,
-      "color": "#1d4ed8",
-      "model": "openrouter/qwen",
-      "fallback_model": "openrouter/kimi",
-      "total_value": 9717.07,
-      "initial_capital": 10000,
-      "total_return_pct": -2.83,
-      "total_return_usd": -282.93,
-      "today_pnl": 54.07,
-      "today_pnl_pct": 0.56,
-      "total_trades": 44,
-      "last_action": "Analysis unavailable",
-      "last_updated": "2026-12-16T15:39:37Z",
-      "cash": 1063.29,
-      "positions": {
-        "MA": {
-          "shares": 4,
-          "current_price": 641.05,
-          "avg_cost": 539.4013
-        },
-        "PGR": {
-          "shares": 5,
-          "avg_cost": 209.88,
-          "current_price": 223.35
-        },
-        "V": {
-          "shares": 2,
-          "avg_cost": 366.48,
-          "current_price": 418.705
-        },
-        "BRK-B": {
-          "shares": 1,
-          "avg_cost": 517.34,
-          "current_price": 555.31
-        },
-        "TRV": {
-          "shares": 1,
-          "avg_cost": 380.16,
-          "current_price": 373.28
-        },
-        "AXP": {
-          "shares": 1,
-          "avg_cost": 306.4804,
-          "current_price": 288.59
-        },
-        "MS": {
-          "shares": 1,
-          "avg_cost": 188.93,
-          "current_price": 159.39
-        },
-        "AAPL": {
-          "shares": 6,
-          "current_price": 325.32,
-          "avg_cost": 351.5617
-        },
-        "BAC": {
-          "shares": 5,
-          "avg_cost": 46.0,
-          "current_price": 44.2501
-        },
-        "WFC": {
-          "shares": 8,
-          "avg_cost": 77.31,
-          "current_price": 73.21
-        }
-      },
-      "rank": 2
-    },
-    {
-      "bot_id": "ray",
-      "display_name": "Ray",
-      "avatar": "\u2696\ufe0f",
-      "bio": "All Weather portfolio. Balanced across all economic environments.",
-      "strategy": "Macro diversification: gold, bonds, commodities, equities",
-      "risk_level": "LOW",
-      "risk_bar": 3,
-      "color": "#f59e0b",
-      "model": "openrouter/kimi",
-      "fallback_model": "openrouter/qwen",
-      "total_value": 9712.66,
-      "initial_capital": 10000,
-      "total_return_pct": -2.87,
-      "total_return_usd": -287.34,
-      "today_pnl": -9.65,
-      "today_pnl_pct": -0.1,
-      "total_trades": 87,
-      "last_action": "Analysis unavailable",
-      "last_updated": "2026-12-16T15:36:51Z",
-      "cash": 1270.82,
-      "positions": {
-        "DJP": {
-          "shares": 5,
-          "current_price": 44.6165,
-          "avg_cost": 44.55
-        },
-        "TLT": {
-          "shares": 24,
-          "current_price": 81.675,
-          "avg_cost": 81.0542
-        },
-        "IEF": {
-          "shares": 7,
-          "current_price": 91.96,
-          "avg_cost": 89.7295
-        },
-        "IAU": {
-          "shares": 29,
-          "current_price": 68.27,
-          "avg_cost": 68.7055
-        },
-        "GLD": {
-          "shares": 5,
-          "current_price": 332.805,
-          "avg_cost": 336.556
-        },
-        "BIL": {
-          "shares": 1,
-          "avg_cost": 91.45,
-          "current_price": 91.535
-        },
-        "GSG": {
-          "shares": 21,
-          "current_price": 31.07,
-          "avg_cost": 32.2086
-        },
-        "PDBC": {
-          "shares": 15,
-          "avg_cost": 13.1537,
-          "current_price": 12.7336
-        },
-        "VWO": {
-          "shares": 5,
-          "avg_cost": 53.875,
-          "current_price": 52.27
-        },
-        "EEM": {
-          "shares": 14,
-          "current_price": 55.33,
-          "avg_cost": 58.3014
-        }
-      },
-      "rank": 3
     },
     {
       "bot_id": "kevin",
@@ -232,86 +82,236 @@
       "color": "#16a34a",
       "model": "openrouter/nemotron",
       "fallback_model": "openrouter/qwen",
-      "total_value": 9702.3,
+      "total_value": 9736.74,
       "initial_capital": 10000,
-      "total_return_pct": -2.98,
-      "total_return_usd": -297.7,
-      "today_pnl": 21.65,
-      "today_pnl_pct": 0.22,
+      "total_return_pct": -2.63,
+      "total_return_usd": -263.26,
+      "today_pnl": 56.09,
+      "today_pnl_pct": 0.58,
       "total_trades": 77,
       "last_action": "Analysis unavailable",
-      "last_updated": "2026-12-16T15:40:41Z",
+      "last_updated": "2026-12-16T16:12:35Z",
       "cash": 1127.77,
       "positions": {
         "T": {
           "shares": 72,
-          "current_price": 22.005,
+          "current_price": 22.105,
           "avg_cost": 21.0126
         },
         "VZ": {
           "shares": 17,
-          "current_price": 47.22,
+          "current_price": 47.575,
           "avg_cost": 44.0557
         },
         "KO": {
           "shares": 10,
           "avg_cost": 82.215,
-          "current_price": 92.33
+          "current_price": 92.9059
         },
         "MO": {
           "shares": 6,
-          "current_price": 74.08,
+          "current_price": 74.735,
           "avg_cost": 70.4883
         },
         "ABBV": {
           "shares": 7,
           "avg_cost": 250.6,
-          "current_price": 283.05
+          "current_price": 283.95
         },
         "SCHD": {
           "shares": 21,
-          "current_price": 32.9297,
+          "current_price": 33.0199,
           "avg_cost": 33.97
         },
         "O": {
           "shares": 8,
-          "current_price": 58.155,
+          "current_price": 58.2,
           "avg_cost": 57.985
         },
         "WPC": {
           "shares": 1,
           "avg_cost": 63.895,
-          "current_price": 64.93
+          "current_price": 65.09
         },
         "ENB": {
           "shares": 5,
           "avg_cost": 46.6,
-          "current_price": 45.495
+          "current_price": 45.43
         },
         "MAIN": {
           "shares": 6,
-          "current_price": 55.67,
+          "current_price": 55.5694,
           "avg_cost": 56.9033
         },
         "VYM": {
           "shares": 1,
           "avg_cost": 158.1771,
-          "current_price": 152.725
+          "current_price": 152.675
         },
         "OHI": {
           "shares": 4,
-          "current_price": 47.54,
+          "current_price": 47.52,
           "avg_cost": 48.6938
         },
         "PM": {
           "shares": 1,
           "avg_cost": 180.14,
-          "current_price": 179.285
+          "current_price": 179.7
         },
         "IBM": {
           "shares": 2,
           "avg_cost": 265.43,
-          "current_price": 266.47
+          "current_price": 268.195
+        }
+      },
+      "rank": 2
+    },
+    {
+      "bot_id": "jamie",
+      "display_name": "Jamie",
+      "avatar": "\ud83c\udfdb\ufe0f",
+      "bio": "The king of Wall Street banks. Old-school financial power.",
+      "strategy": "Traditional banking & financial services ecosystem",
+      "risk_level": "LOW",
+      "risk_bar": 3,
+      "color": "#1d4ed8",
+      "model": "openrouter/qwen",
+      "fallback_model": "openrouter/kimi",
+      "total_value": 9730.81,
+      "initial_capital": 10000,
+      "total_return_pct": -2.69,
+      "total_return_usd": -269.19,
+      "today_pnl": 67.81,
+      "today_pnl_pct": 0.7,
+      "total_trades": 44,
+      "last_action": "Analysis unavailable",
+      "last_updated": "2026-12-16T16:11:31Z",
+      "cash": 1063.29,
+      "positions": {
+        "MA": {
+          "shares": 4,
+          "current_price": 644.785,
+          "avg_cost": 539.4013
+        },
+        "PGR": {
+          "shares": 5,
+          "avg_cost": 209.88,
+          "current_price": 224.255
+        },
+        "V": {
+          "shares": 2,
+          "avg_cost": 366.48,
+          "current_price": 420.375
+        },
+        "BRK-B": {
+          "shares": 1,
+          "avg_cost": 517.34,
+          "current_price": 556.075
+        },
+        "TRV": {
+          "shares": 1,
+          "avg_cost": 380.16,
+          "current_price": 374.24
+        },
+        "AXP": {
+          "shares": 1,
+          "avg_cost": 306.4804,
+          "current_price": 288.6401
+        },
+        "MS": {
+          "shares": 1,
+          "avg_cost": 188.93,
+          "current_price": 159.5
+        },
+        "AAPL": {
+          "shares": 6,
+          "current_price": 323.82,
+          "avg_cost": 351.5617
+        },
+        "BAC": {
+          "shares": 5,
+          "avg_cost": 46.0,
+          "current_price": 44.195
+        },
+        "WFC": {
+          "shares": 8,
+          "avg_cost": 77.31,
+          "current_price": 73.0
+        }
+      },
+      "rank": 3
+    },
+    {
+      "bot_id": "ray",
+      "display_name": "Ray",
+      "avatar": "\u2696\ufe0f",
+      "bio": "All Weather portfolio. Balanced across all economic environments.",
+      "strategy": "Macro diversification: gold, bonds, commodities, equities",
+      "risk_level": "LOW",
+      "risk_bar": 3,
+      "color": "#f59e0b",
+      "model": "openrouter/kimi",
+      "fallback_model": "openrouter/qwen",
+      "total_value": 9695.67,
+      "initial_capital": 10000,
+      "total_return_pct": -3.04,
+      "total_return_usd": -304.33,
+      "today_pnl": -26.64,
+      "today_pnl_pct": -0.27,
+      "total_trades": 87,
+      "last_action": "Analysis unavailable",
+      "last_updated": "2026-12-16T16:08:07Z",
+      "cash": 1270.82,
+      "positions": {
+        "DJP": {
+          "shares": 5,
+          "current_price": 44.6165,
+          "avg_cost": 44.55
+        },
+        "TLT": {
+          "shares": 24,
+          "current_price": 81.725,
+          "avg_cost": 81.0542
+        },
+        "IEF": {
+          "shares": 7,
+          "current_price": 91.975,
+          "avg_cost": 89.7295
+        },
+        "IAU": {
+          "shares": 29,
+          "current_price": 67.975,
+          "avg_cost": 68.7055
+        },
+        "GLD": {
+          "shares": 5,
+          "current_price": 331.39,
+          "avg_cost": 336.556
+        },
+        "BIL": {
+          "shares": 1,
+          "avg_cost": 91.45,
+          "current_price": 91.535
+        },
+        "GSG": {
+          "shares": 21,
+          "current_price": 31.1,
+          "avg_cost": 32.2086
+        },
+        "PDBC": {
+          "shares": 15,
+          "avg_cost": 13.1537,
+          "current_price": 12.7375
+        },
+        "VWO": {
+          "shares": 5,
+          "avg_cost": 53.875,
+          "current_price": 52.16
+        },
+        "EEM": {
+          "shares": 14,
+          "current_price": 55.13,
+          "avg_cost": 58.3014
         }
       },
       "rank": 4
@@ -327,101 +327,101 @@
       "color": "#ca8a04",
       "model": "openrouter/nemotron",
       "fallback_model": "openrouter/qwen",
-      "total_value": 9621.26,
+      "total_value": 9643.53,
       "initial_capital": 10000,
-      "total_return_pct": -3.79,
-      "total_return_usd": -378.74,
-      "today_pnl": -17.06,
-      "today_pnl_pct": -0.18,
+      "total_return_pct": -3.56,
+      "total_return_usd": -356.47,
+      "today_pnl": 5.21,
+      "today_pnl_pct": 0.05,
       "total_trades": 27,
       "last_action": "Analysis unavailable",
-      "last_updated": "2026-12-16T15:46:50Z",
+      "last_updated": "2026-12-16T16:18:17Z",
       "cash": 208.07,
       "positions": {
         "T": {
           "shares": 82,
-          "current_price": 22.005,
+          "current_price": 22.105,
           "avg_cost": 22.4669
         },
         "MAIN": {
           "shares": 15,
-          "current_price": 55.67,
+          "current_price": 55.5694,
           "avg_cost": 55.115
         },
         "VZ": {
           "shares": 29,
-          "current_price": 47.22,
+          "current_price": 47.575,
           "avg_cost": 44.7643
         },
         "GLD": {
           "shares": 3,
-          "current_price": 332.805,
+          "current_price": 331.39,
           "avg_cost": 395.0067
         },
         "PM": {
           "shares": 3,
-          "current_price": 179.285,
+          "current_price": 179.7,
           "avg_cost": 185.1355
         },
         "ABBV": {
           "shares": 3,
-          "current_price": 283.05,
+          "current_price": 283.95,
           "avg_cost": 252.3579
         },
         "ARCC": {
           "shares": 8,
-          "current_price": 17.58,
+          "current_price": 17.645,
           "avg_cost": 18.7425
         },
         "SCHD": {
           "shares": 10,
           "avg_cost": 32.755,
-          "current_price": 32.9297
+          "current_price": 33.0199
         },
         "VYM": {
           "shares": 1,
           "avg_cost": 161.66,
-          "current_price": 152.725
+          "current_price": 152.675
         },
         "JEPI": {
           "shares": 2,
           "avg_cost": 56.7899,
-          "current_price": 54.1855
+          "current_price": 54.2
         },
         "MO": {
           "shares": 5,
-          "current_price": 74.08,
+          "current_price": 74.735,
           "avg_cost": 65.4815
         },
         "O": {
           "shares": 4,
-          "current_price": 58.155,
+          "current_price": 58.2,
           "avg_cost": 59.3
         },
         "OHI": {
           "shares": 3,
           "avg_cost": 46.94,
-          "current_price": 47.54
+          "current_price": 47.52
         },
         "ENB": {
           "shares": 2,
           "avg_cost": 50.2,
-          "current_price": 45.495
+          "current_price": 45.43
         },
         "BTI": {
           "shares": 20,
           "avg_cost": 57.17,
-          "current_price": 56.85
+          "current_price": 56.88
         },
         "WPC": {
           "shares": 3,
           "avg_cost": 65.48,
-          "current_price": 64.93
+          "current_price": 65.09
         },
         "HTGC": {
           "shares": 8,
           "avg_cost": 15.975,
-          "current_price": 14.935
+          "current_price": 14.915
         }
       },
       "rank": 5
@@ -437,25 +437,25 @@
       "color": "#475569",
       "model": "openrouter/qwen",
       "fallback_model": "openrouter/kimi",
-      "total_value": 9614.58,
+      "total_value": 9615.59,
       "initial_capital": 10000,
-      "total_return_pct": -3.85,
-      "total_return_usd": -385.42,
-      "today_pnl": 2.87,
-      "today_pnl_pct": 0.03,
+      "total_return_pct": -3.84,
+      "total_return_usd": -384.41,
+      "today_pnl": 3.88,
+      "today_pnl_pct": 0.04,
       "total_trades": 112,
       "last_action": "Analysis unavailable",
-      "last_updated": "2026-12-16T15:49:03Z",
+      "last_updated": "2026-12-16T16:20:41Z",
       "cash": 1094.84,
       "positions": {
         "SHY": {
           "shares": 13,
-          "current_price": 81.53,
+          "current_price": 81.535,
           "avg_cost": 81.6398
         },
         "XLU": {
           "shares": 30,
-          "current_price": 41.73,
+          "current_price": 41.7001,
           "avg_cost": 42.9812
         },
         "BIL": {
@@ -465,28 +465,28 @@
         },
         "TLT": {
           "shares": 24,
-          "current_price": 81.675,
+          "current_price": 81.725,
           "avg_cost": 80.9483
         },
         "TIP": {
           "shares": 4,
           "avg_cost": 104.71,
-          "current_price": 104.9601
+          "current_price": 104.965
         },
         "IEF": {
           "shares": 2,
           "avg_cost": 92.31,
-          "current_price": 91.96
+          "current_price": 91.975
         },
         "XLF": {
           "shares": 15,
-          "current_price": 52.865,
+          "current_price": 52.945,
           "avg_cost": 53.02
         },
         "VNQ": {
           "shares": 5,
           "avg_cost": 95.2599,
-          "current_price": 94.22
+          "current_price": 94.1
         }
       },
       "rank": 6
@@ -502,81 +502,81 @@
       "color": "#7e22ce",
       "model": "openrouter/qwen",
       "fallback_model": "openrouter/kimi",
-      "total_value": 9605.24,
+      "total_value": 9592.71,
       "initial_capital": 10000,
-      "total_return_pct": -3.95,
-      "total_return_usd": -394.76,
-      "today_pnl": -14.52,
-      "today_pnl_pct": -0.15,
+      "total_return_pct": -4.07,
+      "total_return_usd": -407.29,
+      "today_pnl": -27.05,
+      "today_pnl_pct": -0.28,
       "total_trades": 68,
       "last_action": "Analysis unavailable",
-      "last_updated": "2026-12-16T15:50:22Z",
+      "last_updated": "2026-12-16T16:21:48Z",
       "cash": 522.27,
       "positions": {
         "XLB": {
           "shares": 18,
-          "current_price": 47.86,
+          "current_price": 47.94,
           "avg_cost": 52.5513
         },
         "TLT": {
           "shares": 13,
-          "current_price": 81.675,
+          "current_price": 81.725,
           "avg_cost": 82.3505
         },
         "XLI": {
           "shares": 5,
           "avg_cost": 185.43,
-          "current_price": 159.02
+          "current_price": 158.73
         },
         "GLD": {
           "shares": 3,
-          "current_price": 332.805,
+          "current_price": 331.39,
           "avg_cost": 363.53
         },
         "XLU": {
           "shares": 10,
           "avg_cost": 42.4805,
-          "current_price": 41.73
+          "current_price": 41.7001
         },
         "XLC": {
           "shares": 8,
           "avg_cost": 114.17,
-          "current_price": 107.59
+          "current_price": 107.34
         },
         "XLK": {
           "shares": 7,
-          "current_price": 154.58,
+          "current_price": 153.81,
           "avg_cost": 175.9362
         },
         "XLE": {
           "shares": 18,
-          "current_price": 56.885,
+          "current_price": 56.88,
           "avg_cost": 67.6044
         },
         "XLF": {
           "shares": 5,
-          "current_price": 52.865,
+          "current_price": 52.945,
           "avg_cost": 54.126
         },
         "AAPL": {
           "shares": 2,
-          "current_price": 325.32,
+          "current_price": 323.82,
           "avg_cost": 352.75
         },
         "XLY": {
           "shares": 4,
           "avg_cost": 119.735,
-          "current_price": 112.93
+          "current_price": 113.01
         },
         "XLP": {
           "shares": 1,
           "avg_cost": 91.55,
-          "current_price": 87.565
+          "current_price": 87.98
         },
         "XLV": {
           "shares": 3,
           "avg_cost": 175.96,
-          "current_price": 175.98
+          "current_price": 176.22
         }
       },
       "rank": 7
@@ -592,149 +592,74 @@
       "color": "#64748b",
       "model": "openrouter/kimi",
       "fallback_model": "openrouter/qwen",
-      "total_value": 9598.33,
+      "total_value": 9590.31,
       "initial_capital": 10000,
-      "total_return_pct": -4.02,
-      "total_return_usd": -401.67,
-      "today_pnl": -33.95,
-      "today_pnl_pct": -0.35,
+      "total_return_pct": -4.1,
+      "total_return_usd": -409.69,
+      "today_pnl": -41.97,
+      "today_pnl_pct": -0.44,
       "total_trades": 106,
       "last_action": "Analysis unavailable",
-      "last_updated": "2026-12-16T15:38:29Z",
+      "last_updated": "2026-12-16T16:10:25Z",
       "cash": 2125.26,
       "positions": {
         "BABA": {
           "shares": 10,
           "avg_cost": 86.835,
-          "current_price": 82.7851
+          "current_price": 82.705
         },
         "STLD": {
           "shares": 2,
           "avg_cost": 215.24,
-          "current_price": 209.105
+          "current_price": 209.39
         },
         "CVS": {
           "shares": 1,
           "avg_cost": 82.365,
-          "current_price": 75.66
+          "current_price": 75.6
         },
         "KR": {
           "shares": 10,
           "avg_cost": 66.51,
-          "current_price": 66.17
+          "current_price": 66.27
         },
         "NUE": {
           "shares": 5,
           "avg_cost": 255.45,
-          "current_price": 242.11
+          "current_price": 242.06
         },
         "OXY": {
           "shares": 10,
           "avg_cost": 53.965,
-          "current_price": 47.87
+          "current_price": 47.84
         },
         "INTC": {
           "shares": 15,
           "avg_cost": 54.4801,
-          "current_price": 52.4901
+          "current_price": 52.015
         },
         "BAC": {
           "shares": 12,
           "avg_cost": 46.0,
-          "current_price": 44.2501
+          "current_price": 44.195
         },
         "F": {
           "shares": 40,
           "avg_cost": 11.44,
-          "current_price": 11.435
+          "current_price": 11.36
         },
         "WFC": {
           "shares": 10,
           "avg_cost": 73.1,
-          "current_price": 73.21
+          "current_price": 73.0
         },
         "PFE": {
           "shares": 50,
           "avg_cost": 26.785,
-          "current_price": 25.851
+          "current_price": 25.945
         }
       },
       "rank": 8
-    },
-    {
-      "bot_id": "donald",
-      "display_name": "Donald",
-      "avatar": "\ud83e\udd85",
-      "bio": "America First. Tariffs, defense, drill baby drill.",
-      "strategy": "US defense, energy, steel & tariff beneficiaries",
-      "risk_level": "medium",
-      "risk_bar": 6,
-      "color": "#ef4444",
-      "model": "openrouter/kimi",
-      "fallback_model": "openrouter/qwen",
-      "total_value": 9203.91,
-      "initial_capital": 10000,
-      "total_return_pct": -7.96,
-      "total_return_usd": -796.09,
-      "today_pnl": -66.38,
-      "today_pnl_pct": -0.72,
-      "total_trades": 82,
-      "last_action": "Analysis unavailable",
-      "last_updated": "2026-12-16T15:33:29Z",
-      "cash": 1506.25,
-      "positions": {
-        "LMT": {
-          "shares": 5,
-          "avg_cost": 529.615,
-          "current_price": 575.94
-        },
-        "CVX": {
-          "shares": 1,
-          "avg_cost": 192.8551,
-          "current_price": 190.9
-        },
-        "LHX": {
-          "shares": 1,
-          "avg_cost": 247.7225,
-          "current_price": 255.75
-        },
-        "NOC": {
-          "shares": 4,
-          "avg_cost": 546.34,
-          "current_price": 545.825
-        },
-        "GD": {
-          "shares": 1,
-          "avg_cost": 346.05,
-          "current_price": 354.74
-        },
-        "GEO": {
-          "shares": 10,
-          "avg_cost": 31.71,
-          "current_price": 33.15
-        },
-        "RTX": {
-          "shares": 1,
-          "avg_cost": 201.0,
-          "current_price": 196.09
-        },
-        "NUE": {
-          "shares": 2,
-          "avg_cost": 241.31,
-          "current_price": 242.11
-        },
-        "CAT": {
-          "shares": 1,
-          "avg_cost": 530.52,
-          "current_price": 545.16
-        },
-        "HAL": {
-          "shares": 10,
-          "avg_cost": 26.54,
-          "current_price": 27.63
-        }
-      },
-      "rank": 9
     },
     {
       "bot_id": "george",
@@ -747,31 +672,106 @@
       "color": "#06b6d4",
       "model": "openrouter/kimi",
       "fallback_model": "openrouter/qwen",
-      "total_value": 9200.77,
+      "total_value": 9189.97,
       "initial_capital": 10000,
-      "total_return_pct": -7.99,
-      "total_return_usd": -799.23,
-      "today_pnl": -3.56,
-      "today_pnl_pct": -0.04,
+      "total_return_pct": -8.1,
+      "total_return_usd": -810.03,
+      "today_pnl": -14.36,
+      "today_pnl_pct": -0.16,
       "total_trades": 113,
-      "last_action": "Markets pricing Goldilocks. Real risk: credit contraction triggering reflexive unwind. Dollar up, gold down temporarily - but both rise in true crisis. Bonds the cleanest expression. Positioning for t",
-      "last_updated": "2026-12-16T15:37:11Z",
+      "last_action": "Analysis unavailable",
+      "last_updated": "2026-12-16T16:09:22Z",
       "cash": 577.69,
       "positions": {
         "UUP": {
           "shares": 80,
-          "current_price": 30.455,
+          "current_price": 30.475,
           "avg_cost": 29.4572
         },
         "TLT": {
           "shares": 35,
-          "current_price": 81.675,
+          "current_price": 81.725,
           "avg_cost": 81.2666
         },
         "GLD": {
           "shares": 10,
           "avg_cost": 332.805,
-          "current_price": 332.805
+          "current_price": 331.39
+        }
+      },
+      "rank": 9
+    },
+    {
+      "bot_id": "donald",
+      "display_name": "Donald",
+      "avatar": "\ud83e\udd85",
+      "bio": "America First. Tariffs, defense, drill baby drill.",
+      "strategy": "US defense, energy, steel & tariff beneficiaries",
+      "risk_level": "medium",
+      "risk_bar": 6,
+      "color": "#ef4444",
+      "model": "openrouter/kimi",
+      "fallback_model": "openrouter/qwen",
+      "total_value": 9168.94,
+      "initial_capital": 10000,
+      "total_return_pct": -8.31,
+      "total_return_usd": -831.06,
+      "today_pnl": -101.35,
+      "today_pnl_pct": -1.09,
+      "total_trades": 82,
+      "last_action": "Analysis unavailable",
+      "last_updated": "2026-12-16T16:04:33Z",
+      "cash": 1506.25,
+      "positions": {
+        "LMT": {
+          "shares": 5,
+          "avg_cost": 529.615,
+          "current_price": 572.24
+        },
+        "CVX": {
+          "shares": 1,
+          "avg_cost": 192.8551,
+          "current_price": 191.295
+        },
+        "LHX": {
+          "shares": 1,
+          "avg_cost": 247.7225,
+          "current_price": 255.335
+        },
+        "NOC": {
+          "shares": 4,
+          "avg_cost": 546.34,
+          "current_price": 544.135
+        },
+        "GD": {
+          "shares": 1,
+          "avg_cost": 346.05,
+          "current_price": 355.135
+        },
+        "GEO": {
+          "shares": 10,
+          "avg_cost": 31.71,
+          "current_price": 33.04
+        },
+        "RTX": {
+          "shares": 1,
+          "avg_cost": 201.0,
+          "current_price": 194.69
+        },
+        "NUE": {
+          "shares": 2,
+          "avg_cost": 241.31,
+          "current_price": 242.06
+        },
+        "CAT": {
+          "shares": 1,
+          "avg_cost": 530.52,
+          "current_price": 538.175
+        },
+        "HAL": {
+          "shares": 10,
+          "avg_cost": 26.54,
+          "current_price": 27.58
         }
       },
       "rank": 10
@@ -787,40 +787,40 @@
       "color": "#84cc16",
       "model": "openrouter/nemotron",
       "fallback_model": "openrouter/qwen",
-      "total_value": 9168.6,
+      "total_value": 9150.2,
       "initial_capital": 10000,
-      "total_return_pct": -8.31,
-      "total_return_usd": -831.4,
-      "today_pnl": -17.8,
-      "today_pnl_pct": -0.19,
+      "total_return_pct": -8.5,
+      "total_return_usd": -849.8,
+      "today_pnl": -36.2,
+      "today_pnl_pct": -0.39,
       "total_trades": 10,
       "last_action": "Analysis unavailable",
-      "last_updated": "2026-12-16T15:47:54Z",
+      "last_updated": "2026-12-16T16:19:21Z",
       "cash": 518.82,
       "positions": {
         "VTI": {
           "shares": 8,
           "avg_cost": 368.75,
-          "current_price": 341.33
+          "current_price": 340.7
         },
         "QQQ": {
           "shares": 4,
-          "current_price": 633.08,
+          "current_price": 631.0666,
           "avg_cost": 705.1063
         },
         "SPY": {
           "shares": 4,
           "avg_cost": 750.52,
-          "current_price": 690.86
+          "current_price": 689.69
         },
         "VXUS": {
           "shares": 6,
-          "current_price": 76.455,
+          "current_price": 76.275,
           "avg_cost": 85.9021
         },
         "SCHD": {
           "shares": 5,
-          "current_price": 32.9297,
+          "current_price": 33.0199,
           "avg_cost": 35.0126
         }
       },
@@ -837,114 +837,49 @@
       "color": "#be185d",
       "model": "openrouter/nemotron",
       "fallback_model": "openrouter/qwen",
-      "total_value": 8975.97,
+      "total_value": 8967.55,
       "initial_capital": 10000,
-      "total_return_pct": -10.24,
-      "total_return_usd": -1024.03,
-      "today_pnl": 49.87,
-      "today_pnl_pct": 0.56,
+      "total_return_pct": -10.32,
+      "total_return_usd": -1032.45,
+      "today_pnl": 41.45,
+      "today_pnl_pct": 0.46,
       "total_trades": 89,
       "last_action": "Analysis unavailable",
-      "last_updated": "2026-12-16T15:45:17Z",
+      "last_updated": "2026-12-16T16:17:14Z",
       "cash": 3537.73,
       "positions": {
         "AAPL": {
           "shares": 9,
-          "current_price": 325.32,
+          "current_price": 323.82,
           "avg_cost": 306.8858
         },
         "TPR": {
           "shares": 2,
           "avg_cost": 123.865,
-          "current_price": 117.54
+          "current_price": 118.775
         },
         "CPRI": {
           "shares": 15,
           "avg_cost": 16.5,
-          "current_price": 14.45
+          "current_price": 14.415
         },
         "NKE": {
           "shares": 10,
           "avg_cost": 34.7,
-          "current_price": 33.63
+          "current_price": 33.88
         },
         "RL": {
           "shares": 4,
           "avg_cost": 385.16,
-          "current_price": 385.16
+          "current_price": 385.84
         },
         "RH": {
           "shares": 3,
           "avg_cost": 91.75,
-          "current_price": 60.53
+          "current_price": 59.835
         }
       },
       "rank": 12
-    },
-    {
-      "bot_id": "gordon",
-      "display_name": "Gordon",
-      "avatar": "\ud83e\udd11",
-      "bio": "Greed is good. Finds undervalued corporate prey.",
-      "strategy": "Corporate raider - buys restructuring targets & activist plays",
-      "risk_level": "HIGH",
-      "risk_bar": 7,
-      "color": "#b45309",
-      "model": "openrouter/nemotron",
-      "fallback_model": "openrouter/qwen",
-      "total_value": 8710.81,
-      "initial_capital": 10000,
-      "total_return_pct": -12.89,
-      "total_return_usd": -1289.19,
-      "today_pnl": -70.41,
-      "today_pnl_pct": -0.8,
-      "total_trades": 105,
-      "last_action": "Analysis unavailable",
-      "last_updated": "2026-12-16T15:42:55Z",
-      "cash": 2489.91,
-      "positions": {
-        "HPQ": {
-          "shares": 15,
-          "avg_cost": 29.36,
-          "current_price": 27.67
-        },
-        "CMCSA": {
-          "shares": 20,
-          "avg_cost": 24.629,
-          "current_price": 24.965
-        },
-        "DIS": {
-          "shares": 1,
-          "avg_cost": 119.78,
-          "current_price": 124.87
-        },
-        "PYPL": {
-          "shares": 5,
-          "avg_cost": 55.01,
-          "current_price": 53.365
-        },
-        "INTC": {
-          "shares": 55,
-          "current_price": 52.4901,
-          "avg_cost": 59.0488
-        },
-        "GM": {
-          "shares": 10,
-          "avg_cost": 84.5601,
-          "current_price": 82.49
-        },
-        "VFC": {
-          "shares": 30,
-          "avg_cost": 17.925,
-          "current_price": 17.68
-        },
-        "NKE": {
-          "shares": 20,
-          "avg_cost": 34.3419,
-          "current_price": 33.63
-        }
-      },
-      "rank": 13
     },
     {
       "bot_id": "jordan",
@@ -957,46 +892,111 @@
       "color": "#7c3aed",
       "model": "openrouter/nemotron",
       "fallback_model": "openrouter/qwen",
-      "total_value": 8683.71,
+      "total_value": 8715.24,
       "initial_capital": 10000,
-      "total_return_pct": -13.16,
-      "total_return_usd": -1316.29,
-      "today_pnl": -230.4,
-      "today_pnl_pct": -2.58,
+      "total_return_pct": -12.85,
+      "total_return_usd": -1284.76,
+      "today_pnl": -198.87,
+      "today_pnl_pct": -2.23,
       "total_trades": 136,
       "last_action": "Analysis unavailable",
-      "last_updated": "2026-12-16T15:44:05Z",
+      "last_updated": "2026-12-16T16:16:06Z",
       "cash": 2582.48,
       "positions": {
         "PLTR": {
           "shares": 5,
-          "current_price": 180.43,
+          "current_price": 180.085,
           "avg_cost": 172.5175
         },
         "AMC": {
           "shares": 500,
           "avg_cost": 3.05,
-          "current_price": 3.405
+          "current_price": 3.535
         },
         "MSTR": {
           "shares": 14,
           "avg_cost": 69.8865,
-          "current_price": 52.9299
+          "current_price": 51.9651
         },
         "HOOD": {
           "shares": 13,
           "avg_cost": 71.755,
-          "current_price": 63.98
+          "current_price": 63.24
         },
         "GME": {
           "shares": 14,
           "avg_cost": 20.9101,
-          "current_price": 21.23
+          "current_price": 21.15
         },
         "AAPL": {
           "shares": 5,
           "avg_cost": 329.935,
-          "current_price": 325.32
+          "current_price": 323.82
+        }
+      },
+      "rank": 13
+    },
+    {
+      "bot_id": "gordon",
+      "display_name": "Gordon",
+      "avatar": "\ud83e\udd11",
+      "bio": "Greed is good. Finds undervalued corporate prey.",
+      "strategy": "Corporate raider - buys restructuring targets & activist plays",
+      "risk_level": "HIGH",
+      "risk_bar": 7,
+      "color": "#b45309",
+      "model": "openrouter/nemotron",
+      "fallback_model": "openrouter/qwen",
+      "total_value": 8689.28,
+      "initial_capital": 10000,
+      "total_return_pct": -13.11,
+      "total_return_usd": -1310.72,
+      "today_pnl": -91.94,
+      "today_pnl_pct": -1.05,
+      "total_trades": 105,
+      "last_action": "Analysis unavailable",
+      "last_updated": "2026-12-16T16:14:58Z",
+      "cash": 2489.91,
+      "positions": {
+        "HPQ": {
+          "shares": 15,
+          "avg_cost": 29.36,
+          "current_price": 27.73
+        },
+        "CMCSA": {
+          "shares": 20,
+          "avg_cost": 24.629,
+          "current_price": 25.08
+        },
+        "DIS": {
+          "shares": 1,
+          "avg_cost": 119.78,
+          "current_price": 125.745
+        },
+        "PYPL": {
+          "shares": 5,
+          "avg_cost": 55.01,
+          "current_price": 53.76
+        },
+        "INTC": {
+          "shares": 55,
+          "current_price": 52.015,
+          "avg_cost": 59.0488
+        },
+        "GM": {
+          "shares": 10,
+          "avg_cost": 84.5601,
+          "current_price": 81.92
+        },
+        "VFC": {
+          "shares": 30,
+          "avg_cost": 17.925,
+          "current_price": 17.655
+        },
+        "NKE": {
+          "shares": 20,
+          "avg_cost": 34.3419,
+          "current_price": 33.88
         }
       },
       "rank": 14
@@ -1012,20 +1012,20 @@
       "color": "#b91c1c",
       "model": "openrouter/nemotron",
       "fallback_model": "openrouter/qwen",
-      "total_value": 8280.06,
+      "total_value": 8274.43,
       "initial_capital": 10000,
-      "total_return_pct": -17.2,
-      "total_return_usd": -1719.94,
-      "today_pnl": -49.85,
-      "today_pnl_pct": -0.6,
+      "total_return_pct": -17.26,
+      "total_return_usd": -1725.57,
+      "today_pnl": -55.48,
+      "today_pnl_pct": -0.67,
       "total_trades": 80,
       "last_action": "Analysis unavailable",
-      "last_updated": "2026-12-16T15:52:32Z",
+      "last_updated": "2026-12-16T16:23:53Z",
       "cash": 512.45,
       "positions": {
         "BABA": {
           "shares": 23,
-          "current_price": 82.7851,
+          "current_price": 82.705,
           "avg_cost": 97.0536
         },
         "JD": {
@@ -1035,38 +1035,38 @@
         },
         "PDD": {
           "shares": 21,
-          "current_price": 86.37,
+          "current_price": 86.55,
           "avg_cost": 78.521
         },
         "NTES": {
           "shares": 5,
           "avg_cost": 99.603,
-          "current_price": 107.09
+          "current_price": 106.96
         },
         "BIDU": {
           "shares": 10,
-          "current_price": 61.39,
+          "current_price": 60.86,
           "avg_cost": 64.175
         },
         "BILI": {
           "shares": 21,
-          "current_price": 12.5501,
+          "current_price": 12.4987,
           "avg_cost": 12.1461
         },
         "NIO": {
           "shares": 20,
           "avg_cost": 2.277,
-          "current_price": 2.53
+          "current_price": 2.52
         },
         "TME": {
           "shares": 4,
           "avg_cost": 10.365,
-          "current_price": 10.4512
+          "current_price": 10.375
         },
         "IQ": {
           "shares": 50,
           "avg_cost": 0.4722,
-          "current_price": 0.4608
+          "current_price": 0.46
         }
       },
       "rank": 15
@@ -1082,41 +1082,36 @@
       "color": "#f97316",
       "model": "openrouter/qwen",
       "fallback_model": "openrouter/kimi",
-      "total_value": 8071.96,
+      "total_value": 8031.17,
       "initial_capital": 10000,
-      "total_return_pct": -19.28,
-      "total_return_usd": -1928.04,
-      "today_pnl": -36.32,
-      "today_pnl_pct": -0.45,
-      "total_trades": 88,
-      "last_action": "Traded",
-      "last_updated": "2026-12-16T15:31:17Z",
-      "cash": 1397.82,
+      "total_return_pct": -19.69,
+      "total_return_usd": -1968.83,
+      "today_pnl": -77.11,
+      "today_pnl_pct": -0.95,
+      "total_trades": 92,
+      "last_action": "Aggressive Momentum Play",
+      "last_updated": "2026-12-16T16:02:16Z",
+      "cash": 2043.1,
       "positions": {
-        "TSLA": {
-          "shares": 4,
-          "current_price": 363.4649,
-          "avg_cost": 366.15
-        },
         "PLTR": {
           "shares": 6,
-          "current_price": 180.43,
+          "current_price": 180.085,
           "avg_cost": 172.0654
         },
-        "IONQ": {
-          "shares": 25,
-          "current_price": 29.68,
-          "avg_cost": 29.772
-        },
         "AMD": {
-          "shares": 4,
-          "avg_cost": 420.58,
-          "current_price": 442.275
+          "shares": 6,
+          "current_price": 436.77,
+          "avg_cost": 425.9767
         },
         "AAPL": {
           "shares": 5,
           "avg_cost": 325.32,
-          "current_price": 325.32
+          "current_price": 323.82
+        },
+        "META": {
+          "shares": 1,
+          "avg_cost": 667.84,
+          "current_price": 667.84
         }
       },
       "rank": 16
@@ -1132,56 +1127,56 @@
       "color": "#8b5cf6",
       "model": "openrouter/kimi",
       "fallback_model": "openrouter/qwen",
-      "total_value": 7900.64,
+      "total_value": 7854.7,
       "initial_capital": 10000,
-      "total_return_pct": -20.99,
-      "total_return_usd": -2099.36,
-      "today_pnl": -107.22,
-      "today_pnl_pct": -1.34,
+      "total_return_pct": -21.45,
+      "total_return_usd": -2145.3,
+      "today_pnl": -153.16,
+      "today_pnl_pct": -1.91,
       "total_trades": 57,
       "last_action": "Analysis unavailable",
-      "last_updated": "2026-12-16T15:35:45Z",
+      "last_updated": "2026-12-16T16:07:01Z",
       "cash": 576.93,
       "positions": {
         "TSLA": {
           "shares": 7,
           "avg_cost": 402.185,
-          "current_price": 363.4649
+          "current_price": 363.04
         },
         "CRSP": {
           "shares": 14,
-          "current_price": 39.14,
+          "current_price": 38.955,
           "avg_cost": 53.8428
         },
         "BEAM": {
           "shares": 20,
           "avg_cost": 26.39,
-          "current_price": 27.11
+          "current_price": 26.93
         },
         "RXRX": {
           "shares": 177,
-          "current_price": 2.6301,
+          "current_price": 2.615,
           "avg_cost": 3.13
         },
         "RKLB": {
           "shares": 12,
-          "current_price": 51.8,
+          "current_price": 51.3583,
           "avg_cost": 45.0217
         },
         "COIN": {
           "shares": 15,
-          "current_price": 87.195,
+          "current_price": 85.7,
           "avg_cost": 92.3
         },
         "AFRM": {
           "shares": 15,
           "avg_cost": 63.735,
-          "current_price": 64.595
+          "current_price": 64.27
         },
         "AAPL": {
           "shares": 1,
           "avg_cost": 325.27,
-          "current_price": 325.32
+          "current_price": 323.82
         }
       },
       "rank": 17
@@ -1197,41 +1192,41 @@
       "color": "#ec4899",
       "model": "openrouter/qwen",
       "fallback_model": "openrouter/kimi",
-      "total_value": 7809.53,
+      "total_value": 7758.73,
       "initial_capital": 10000,
-      "total_return_pct": -21.9,
-      "total_return_usd": -2190.47,
-      "today_pnl": -47.06,
-      "today_pnl_pct": -0.6,
+      "total_return_pct": -22.41,
+      "total_return_usd": -2241.27,
+      "today_pnl": -97.86,
+      "today_pnl_pct": -1.25,
       "total_trades": 70,
       "last_action": "Analysis unavailable",
-      "last_updated": "2026-12-16T15:34:38Z",
+      "last_updated": "2026-12-16T16:05:53Z",
       "cash": 556.95,
       "positions": {
         "NVDA": {
           "shares": 9,
-          "current_price": 120.35,
+          "current_price": 119.5101,
           "avg_cost": 145.6836
         },
         "MSFT": {
           "shares": 5,
-          "current_price": 420.095,
+          "current_price": 419.665,
           "avg_cost": 468.676
         },
         "AMD": {
           "shares": 4,
-          "current_price": 442.275,
+          "current_price": 436.77,
           "avg_cost": 420.9572
         },
         "MU": {
           "shares": 2,
           "avg_cost": 771.33,
-          "current_price": 789.6767
+          "current_price": 785.4904
         },
         "AVGO": {
           "shares": 2,
           "avg_cost": 352.725,
-          "current_price": 360.25
+          "current_price": 354.9
         }
       },
       "rank": 18
@@ -1247,65 +1242,65 @@
       "color": "#d97706",
       "model": "openrouter/qwen",
       "fallback_model": "openrouter/kimi",
-      "total_value": 4983.88,
+      "total_value": 4879.11,
       "initial_capital": 10000,
-      "total_return_pct": -50.16,
-      "total_return_usd": -5016.12,
-      "today_pnl": -118.19,
-      "today_pnl_pct": -2.32,
+      "total_return_pct": -51.21,
+      "total_return_usd": -5120.89,
+      "today_pnl": -222.96,
+      "today_pnl_pct": -4.37,
       "total_trades": 97,
       "last_action": "Analysis unavailable",
-      "last_updated": "2026-12-16T15:51:28Z",
+      "last_updated": "2026-12-16T16:22:52Z",
       "cash": 305.3,
       "positions": {
         "MSTR": {
           "shares": 30,
-          "current_price": 52.9299,
+          "current_price": 51.9651,
           "avg_cost": 110.617
         },
         "BITO": {
           "shares": 39,
-          "current_price": 11.3833,
+          "current_price": 11.3251,
           "avg_cost": 11.5521
         },
         "RIOT": {
           "shares": 36,
-          "current_price": 16.5065,
+          "current_price": 15.965,
           "avg_cost": 16.4975
         },
         "CIFR": {
           "shares": 39,
-          "current_price": 6.355,
+          "current_price": 6.11,
           "avg_cost": 6.7356
         },
         "HUT": {
           "shares": 2,
-          "current_price": 54.8146,
+          "current_price": 53.15,
           "avg_cost": 58.1075
         },
         "HOOD": {
           "shares": 1,
           "avg_cost": 71.475,
-          "current_price": 63.98
+          "current_price": 63.24
         },
         "CLSK": {
           "shares": 122,
-          "current_price": 4.2899,
+          "current_price": 4.1684,
           "avg_cost": 5.3931
         },
         "BTBT": {
           "shares": 56,
-          "current_price": 0.4513,
+          "current_price": 0.4359,
           "avg_cost": 0.5734
         },
         "COIN": {
           "shares": 10,
-          "current_price": 87.195,
+          "current_price": 85.7,
           "avg_cost": 101.2435
         },
         "MARA": {
           "shares": 49,
-          "current_price": 4.295,
+          "current_price": 4.095,
           "avg_cost": 4.8818
         }
       },
@@ -1322,151 +1317,151 @@
       "color": "#dc2626",
       "model": "openrouter/qwen",
       "fallback_model": "openrouter/kimi",
-      "total_value": 4816.13,
+      "total_value": 4772.1,
       "initial_capital": 10000,
-      "total_return_pct": -51.84,
-      "total_return_usd": -5183.87,
-      "today_pnl": -57.91,
-      "today_pnl_pct": -1.19,
+      "total_return_pct": -52.28,
+      "total_return_usd": -5227.9,
+      "today_pnl": -101.94,
+      "today_pnl_pct": -2.09,
       "total_trades": 57,
       "last_action": "Analysis unavailable",
-      "last_updated": "2026-12-16T15:41:47Z",
+      "last_updated": "2026-12-16T16:13:41Z",
       "cash": 443.12,
       "positions": {
         "TQQQ": {
           "shares": 50,
           "avg_cost": 73.34,
-          "current_price": 44.26
+          "current_price": 43.855
         },
         "SOXL": {
           "shares": 25,
-          "current_price": 34.49,
+          "current_price": 33.78,
           "avg_cost": 75.8329
         },
         "RKLB": {
           "shares": 6,
-          "current_price": 51.8,
+          "current_price": 51.3583,
           "avg_cost": 50.52
         },
         "PLTR": {
           "shares": 3,
-          "current_price": 180.43,
+          "current_price": 180.085,
           "avg_cost": 162.1383
         },
         "NVDA": {
           "shares": 1,
           "avg_cost": 151.1099,
-          "current_price": 120.35
+          "current_price": 119.5101
         },
         "AAPL": {
           "shares": 1,
           "avg_cost": 351.305,
-          "current_price": 325.32
+          "current_price": 323.82
         }
       },
       "rank": 20
     }
   ],
   "portfolio_history": [
-    9688.13,
-    9615.36,
-    9731.67,
-    9704.46,
-    9462.93,
-    9554.58,
-    9465.99,
-    9488.71,
-    9405.21,
-    9443.83,
-    9341.59,
-    9605.02,
-    9807.5,
-    9699.91,
-    9697.29,
-    10060.91,
-    9989.39,
-    9797.62,
-    9844.34,
-    9848.99,
-    9860.81,
-    9701.58,
-    9703.47,
-    9721.27,
-    9691.34,
-    9843.28,
-    10295.07,
-    10386.27,
-    10292.27,
-    10355.73,
-    10247.99,
-    10148.73,
-    10121.96,
-    10244.41,
-    10349.76,
-    10176.08,
-    10026.34,
-    9972.76,
-    10024.35,
-    9589.5,
-    9689.17,
-    9455.94,
-    9549.6,
-    9808.85,
-    9480.63,
-    9509.65,
-    9559.37,
-    9652.15,
-    9590.95,
-    9633.49,
-    9629.47,
-    9224.35,
-    9051.84,
-    9108.4,
-    9255.9,
-    9184.03,
-    8774.15,
-    8778.09,
-    8988.11,
-    8780.37,
-    8998.92,
-    9072.72,
-    9006.01,
-    9105.9,
-    9074.68,
-    8797.51,
-    8751.92,
-    8705.58,
-    8614.66,
-    8618.86,
-    8507.27,
-    8517.31,
-    8604.36,
-    8505.94,
-    8309.86,
-    8682.29,
-    8578.25,
-    8638.81,
-    8596.67,
-    8610.61,
-    8474.41,
-    8905.91,
-    8906.87,
-    8987.93,
-    8991.82,
-    8953.88,
-    8980.26,
-    8732.24,
-    8657.22,
-    8441.2,
-    8250.02,
-    8269.78,
-    8331.34,
-    8433.97,
-    8255.89,
-    8161.1,
-    8135.55,
-    8061.86,
-    8029.55,
-    8008.5
+    9705.48,
+    9692.06,
+    9712.33,
+    9695.3,
+    9506.68,
+    9601.5,
+    9427.97,
+    9434.66,
+    9445.59,
+    9442.86,
+    9323.67,
+    9601.94,
+    9753.62,
+    9720.89,
+    9713.39,
+    10042.24,
+    10043.79,
+    9736.46,
+    10072.54,
+    9841.91,
+    9786.73,
+    9729.35,
+    9764.25,
+    9702.18,
+    9631.5,
+    9897.18,
+    10333.83,
+    10449.73,
+    10289.81,
+    10371.65,
+    10150.06,
+    10146.56,
+    10165.02,
+    10227.58,
+    10337.54,
+    10114.39,
+    10061.02,
+    9965.3,
+    9950.96,
+    9709.66,
+    9600.05,
+    9616.16,
+    9644.93,
+    9763.28,
+    9446.08,
+    9470.73,
+    9530.18,
+    9643.18,
+    9589.17,
+    9651.07,
+    9351.36,
+    9191.29,
+    9002.67,
+    9095.27,
+    9285.69,
+    8876.14,
+    8838.18,
+    8968.09,
+    8888.68,
+    8805.11,
+    9050.24,
+    9092.3,
+    9038.76,
+    9063.72,
+    9072.85,
+    8758.31,
+    8715.8,
+    8714.5,
+    8587.85,
+    8612.99,
+    8536.33,
+    8509.47,
+    8617.09,
+    8454.42,
+    8437.99,
+    8636.25,
+    8602.46,
+    8552.23,
+    8639.58,
+    8585.46,
+    8593.08,
+    8978.55,
+    8921.56,
+    8995.33,
+    8992.82,
+    8958.38,
+    8984.33,
+    8738.65,
+    8638.33,
+    8231.81,
+    8258.92,
+    8220.37,
+    8332.91,
+    8422.05,
+    8215.62,
+    8120.41,
+    8069.12,
+    8011.2,
+    8037.51,
+    8004.38
   ]
 }
